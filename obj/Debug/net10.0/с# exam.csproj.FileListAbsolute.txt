@@ -1,0 +1,14 @@
+C:\Users\ismomir\OneDrive\Desktop\с# exam\bin\Debug\net10.0\с# exam.exe
+C:\Users\ismomir\OneDrive\Desktop\с# exam\bin\Debug\net10.0\с# exam.deps.json
+C:\Users\ismomir\OneDrive\Desktop\с# exam\bin\Debug\net10.0\с# exam.runtimeconfig.json
+C:\Users\ismomir\OneDrive\Desktop\с# exam\bin\Debug\net10.0\с# exam.dll
+C:\Users\ismomir\OneDrive\Desktop\с# exam\bin\Debug\net10.0\с# exam.pdb
+C:\Users\ismomir\OneDrive\Desktop\с# exam\obj\Debug\net10.0\с# exam.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ismomir\OneDrive\Desktop\с# exam\obj\Debug\net10.0\с# exam.AssemblyInfoInputs.cache
+C:\Users\ismomir\OneDrive\Desktop\с# exam\obj\Debug\net10.0\с# exam.AssemblyInfo.cs
+C:\Users\ismomir\OneDrive\Desktop\с# exam\obj\Debug\net10.0\с# exam.csproj.CoreCompileInputs.cache
+C:\Users\ismomir\OneDrive\Desktop\с# exam\obj\Debug\net10.0\с# exam.dll
+C:\Users\ismomir\OneDrive\Desktop\с# exam\obj\Debug\net10.0\refint\с# exam.dll
+C:\Users\ismomir\OneDrive\Desktop\с# exam\obj\Debug\net10.0\с# exam.pdb
+C:\Users\ismomir\OneDrive\Desktop\с# exam\obj\Debug\net10.0\с# exam.genruntimeconfig.cache
+C:\Users\ismomir\OneDrive\Desktop\с# exam\obj\Debug\net10.0\ref\с# exam.dll
