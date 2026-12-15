@@ -1,4 +1,58 @@
-﻿// 1)+++++++++++++++++++++++++++++++++++++++++
+﻿// new homework
+
+// 1)+++++++++++++++++++++++++++++++++++++
+// Rectangle rect = new Rectangle();
+// rect.Width = 5;
+// rect.Height = 10;
+// rect.Color = "Blue";
+
+// Console.WriteLine("Color: " + rect.Color);
+// Console.WriteLine("Area: " + rect.GetArea());
+// Console.WriteLine("Perimeter: " + rect.GetPerimeter());
+
+// 2)++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+// User user = new User();
+// user.FirstName = "Абдулло";
+// user.LastName = "Абдуллоев";
+// user.Username = "abdullo";
+// user.Password = "12345";
+
+// user.Login("abdullo", "12345");
+// Console.WriteLine(user.GetFullInfo());
+
+// user.Logout();
+// Console.WriteLine(user.GetFullInfo());
+
+
+// 3)++++++++++++++++++++++++++++++++++++++++
+
+
+
+Author a3 = new Author("Абдулло", 28, "Таджикистан");
+a3.CelebrateBirthday();
+a3.Introduce();
+Console.WriteLine("Возраст после дня рождения: " + a3.GetAge());
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// 1)+++++++++++++++++++++++++++++++++++++++++
 // Person person = new Person();
 // person.FirstName = "Shahrom";
 // person.LastName = "Sharipov";
@@ -227,48 +281,48 @@
 
 
 // 9)+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-using System.Collections.Generic;
+// using System.Collections.Generic;
 
-Movie m1 = new Movie();
-m1.SetMovieName("Интерстеллар", "Фантастика", 180, 0);
+// Movie m1 = new Movie();
+// m1.SetMovieName("Интерстеллар", "Фантастика", 180, 0);
 
-Movie m2 = new Movie();
-m2.SetMovieName("Побег из Шоушенка", "Драма", 142, 0);
+// Movie m2 = new Movie();
+// m2.SetMovieName("Побег из Шоушенка", "Драма", 142, 0);
 
-Movie m3 = new Movie();
-m3.SetMovieName("Один дома", "Комедия", 103, 0);
+// Movie m3 = new Movie();
+// m3.SetMovieName("Один дома", "Комедия", 103, 0);
 
-Movie m4 = new Movie();
-m4.SetMovieName("Безумный Макс", "Боевик", 120, 0);
+// Movie m4 = new Movie();
+// m4.SetMovieName("Безумный Макс", "Боевик", 120, 0);
 
-Movie m5 = new Movie();
-m5.SetMovieName("Матрица", "Фантастика", 136, 0);
+// Movie m5 = new Movie();
+// m5.SetMovieName("Матрица", "Фантастика", 136, 0);
 
-List<Movie> catalog = new List<Movie> { m1, m2, m3, m4, m5 };
+// List<Movie> catalog = new List<Movie> { m1, m2, m3, m4, m5 };
 
-User user = new User("Самира");
+// User user = new User("Самира");
 
-// 2. Пользователь смотрит 3 фильма
-user.WatchMovie(m1);
-user.WatchMovie(m2);
-user.WatchMovie(m4);
+// // 2. Пользователь смотрит 3 фильма
+// user.WatchMovie(m1);
+// user.WatchMovie(m2);
+// user.WatchMovie(m4);
 
-// 3. Пользователь ставит рейтинг каждому фильму
-user.RateMovie(m1, 9.5);
-user.RateMovie(m2, 9.0);
-user.RateMovie(m4, 8.0);
+// // 3. Пользователь ставит рейтинг каждому фильму
+// user.RateMovie(m1, 9.5);
+// user.RateMovie(m2, 9.0);
+// user.RateMovie(m4, 8.0);
 
-// 4. Выводим список просмотренных фильмов с оценками
-Console.WriteLine($"Просмотренные фильмы пользователя {user.Name}:");
-List<Movie> history = user.GetWatchHistory();
-foreach (Movie movie in history)
-{
-    Console.WriteLine($"- {movie.Title} ({movie.Genre}, {movie.Duration} мин) — оценка: {movie.Rating}");
-}
+// // 4. Выводим список просмотренных фильмов с оценками
+// Console.WriteLine($"Просмотренные фильмы пользователя {user.Name}:");
+// List<Movie> history = user.GetWatchHistory();
+// foreach (Movie movie in history)
+// {
+//     Console.WriteLine($"- {movie.Title} ({movie.Genre}, {movie.Duration} мин) — оценка: {movie.Rating}");
+// }
 
-// 5. Показываем среднюю оценку по всем фильмам
-Console.WriteLine();
-user.GetAverageRating();
+// // 5. Показываем среднюю оценку по всем фильмам
+// Console.WriteLine();
+// user.GetAverageRating();
 
 
 

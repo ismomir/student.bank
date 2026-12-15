@@ -1,3 +1,145 @@
+// // new homework
+
+// // 1)++++++++++++++++++++++++++++++++++++++++++
+// public class Rectangle
+// {
+//     public int Width { get; set; }
+//     public int Height { get; set; }
+//     public string Color { get; set; }
+
+// public int GetArea()
+//     {
+//         return Width * Height;
+//     }
+
+// public int GetPerimeter()
+//     {
+//         return 2 * (Width + Height);
+//     }
+// }
+
+// 2)++++++++++++++++++++++++++++++++++++++++
+// public class User
+// {
+//     public string FirstName { get; set; }
+//     public string LastName { get; set; }
+//     public string Username { get; set; }
+//     public string Password { get; set; }
+//     public bool IsLoggedIn { get; set; }
+
+// public void Login(string username, string password)
+//     {
+//         if (username == Username && password == Password)
+//         {
+//             IsLoggedIn = true;
+//             Console.WriteLine("Пользователь успешно зарегистрирован");
+//         }
+//         else
+//         {
+//             Console.WriteLine("Ваш пароль или имя неверны");
+//         }
+//     }
+// public void Logout()
+//     {
+//         IsLoggedIn = false;
+//     }
+
+// public string GetFullInfo()
+//     {
+//         return FirstName + " " + LastName + " - " + IsLoggedIn.ToString().ToLower();
+//     }
+// }
+
+
+// 3)+++++++++++++++++++++++++++++++++++++++++++
+
+
+public class Author
+{
+    private string name;
+    private int age;
+    private string nationality;
+
+    public string Name
+    {
+        get { return name; }
+        set { name = value; }
+    }
+
+    public int Age
+    {
+        get { return age; }
+        set { age = value; }
+    }
+
+    public string Nationality
+    {
+        get { return nationality; }
+        set { nationality = value; }
+    }
+
+public Author() {}
+    
+
+
+
+    public Author(string name, int age, string nationality)
+    {
+        this.name = name;
+        this.age = age;
+        this.nationality = nationality;
+    }
+
+public string GetName()
+    {
+        return name;
+    }
+
+    public int GetAge()
+    {
+        return age;
+    }
+
+    public string GetNationality()
+    {
+        return nationality;
+    }
+
+    public void Introduce()
+    {
+        Console.WriteLine($"Меня зовут {name}. Мне {age} лет. Я из {nationality}.");
+    }
+
+    public void CelebrateBirthday()
+    {
+        age++;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 // 1)+++++++++++++++++++++++++++++++
@@ -457,81 +599,81 @@
 // }
 
 // 9)+++++++++++++++++++++++++++++++++++++++++
-class Movie
-{
-    public string Title = "";
-    public string Genre = "";
-    public int Duration;
-    public double Rating;
+// class Movie
+// {
+//     public string Title = "";
+//     public string Genre = "";
+//     public int Duration;
+//     public double Rating;
 
-    public void SetMovieName(string title, string genre, int duration, double rating)
-    {
-        Title = title;
-        Genre = genre;
-        Duration = duration;
-        Rating = rating;
-    }
-}
+//     public void SetMovieName(string title, string genre, int duration, double rating)
+//     {
+//         Title = title;
+//         Genre = genre;
+//         Duration = duration;
+//         Rating = rating;
+//     }
+// }
 
-class User
-{
-    public string Name;
-    public List<Movie> WatchedMovies = new List<Movie>();
+// class User
+// {
+//     public string Name;
+//     public List<Movie> WatchedMovies = new List<Movie>();
 
-    public User(string name)
-    {
-        Name = name;
-    }
+//     public User(string name)
+//     {
+//         Name = name;
+//     }
 
-    public void WatchMovie(Movie movie)
-    {
-        if (!WatchedMovies.Contains(movie))
-        {
-            WatchedMovies.Add(movie);
-        }
-        Console.WriteLine($"{Name} посмотрел(а) фильм \"{movie.Title}\".");
-    }
+//     public void WatchMovie(Movie movie)
+//     {
+//         if (!WatchedMovies.Contains(movie))
+//         {
+//             WatchedMovies.Add(movie);
+//         }
+//         Console.WriteLine($"{Name} посмотрел(а) фильм \"{movie.Title}\".");
+//     }
 
-    public List<Movie> GetWatchHistory()
-    {
-        return WatchedMovies;
-    }
+//     public List<Movie> GetWatchHistory()
+//     {
+//         return WatchedMovies;
+//     }
 
-    public void RateMovie(Movie movie, double rating)
-    {
-        movie.Rating = rating;
-        Console.WriteLine($"Фильму \"{movie.Title}\" поставлена оценка: {rating}");
-    }
+//     public void RateMovie(Movie movie, double rating)
+//     {
+//         movie.Rating = rating;
+//         Console.WriteLine($"Фильму \"{movie.Title}\" поставлена оценка: {rating}");
+//     }
 
-    public List<Movie> RecommendByGenre(string genre)
-    {
-        List<Movie> recommendations = new List<Movie>();
-        foreach (Movie movie in WatchedMovies)
-        {
-            if (movie.Genre == genre)
-            {
-                recommendations.Add(movie);
-            }
-        }
-        return recommendations;
-    }
+//     public List<Movie> RecommendByGenre(string genre)
+//     {
+//         List<Movie> recommendations = new List<Movie>();
+//         foreach (Movie movie in WatchedMovies)
+//         {
+//             if (movie.Genre == genre)
+//             {
+//                 recommendations.Add(movie);
+//             }
+//         }
+//         return recommendations;
+//     }
 
-    public double GetAverageRating()
-    {
-        if (WatchedMovies.Count == 0)
-        {
-            Console.WriteLine("Средний рейтинг: 0");
-            return 0;
-        }
+//     public double GetAverageRating()
+//     {
+//         if (WatchedMovies.Count == 0)
+//         {
+//             Console.WriteLine("Средний рейтинг: 0");
+//             return 0;
+//         }
 
-        double sum = 0;
-        foreach (Movie movie in WatchedMovies)
-        {
-            sum += movie.Rating;
-        }
+//         double sum = 0;
+//         foreach (Movie movie in WatchedMovies)
+//         {
+//             sum += movie.Rating;
+//         }
 
-        double avg = sum / WatchedMovies.Count;
-        Console.WriteLine($"Средний рейтинг: {avg:F1}");
-        return avg;
-    }
-}
+//         double avg = sum / WatchedMovies.Count;
+//         Console.WriteLine($"Средний рейтинг: {avg:F1}");
+//         return avg;
+//     }
+// }

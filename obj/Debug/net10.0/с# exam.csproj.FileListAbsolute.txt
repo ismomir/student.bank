@@ -12,3 +12,4 @@ C:\Users\ismomir\OneDrive\Desktop\с# exam\obj\Debug\net10.0\refint\с# exam.dll
 C:\Users\ismomir\OneDrive\Desktop\с# exam\obj\Debug\net10.0\с# exam.pdb
 C:\Users\ismomir\OneDrive\Desktop\с# exam\obj\Debug\net10.0\с# exam.genruntimeconfig.cache
 C:\Users\ismomir\OneDrive\Desktop\с# exam\obj\Debug\net10.0\ref\с# exam.dll
+C:\Users\ismomir\OneDrive\Desktop\с# exam\obj\Debug\net10.0\с# exam.sourcelink.json
