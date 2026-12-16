@@ -1,3 +1,217 @@
+// public class Book
+// {
+//     public string Title { get; set; }
+//     public string Author { get; set; }
+//     public int Year { get; set; }
+
+//     public Book(string title, string author, int year)
+//     {
+//         Title = title;
+//         Author = author;
+//         Year = year;
+//     }
+
+//     public string GetInfo()
+//     {
+//         return $"Название: {Title}, Автор: {Author}, Год: {Year}";
+//     }
+
+//     public bool IsPublishedRecently()
+//     {
+//         if (Year > 2010)
+//         {
+//             return true;
+//         }
+//         else
+//         {
+//             return false;
+//         }
+//     }
+// }
+// +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+// 2)
+class Circle
+{
+    private double radius;
+    private double PI = 3.14159;
+
+    // Конструктор с параметром
+    public Circle(double radius)
+    {
+        this.radius = radius;
+    }
+
+    // Конструктор без параметров
+    public Circle()
+    {
+        radius = 0.0;
+    }
+
+    // Метод для установки значения поля radius
+    public void SetRadius(double radius)
+    {
+        this.radius = radius;
+    }
+
+    // Метод для получения значения поля radius
+    public double GetRadius()
+    {
+        return radius;
+    }
+
+    // Площадь окружности
+    public double GetArea()
+    {
+        return PI * radius * radius;
+    }
+
+    // Диаметр окружности
+    public double GetDiameter()
+    {
+        return radius * 2;
+    }
+
+    // Длина окружности
+    public double GetCircumference()
+    {
+        return 2 * PI * radius;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// public class Student
+// {
+//     public int Id { get; set; }
+//     public string Name { get; set; }
+//     public int Age { get; set; }
+//     public double Avarage { get; set; }
+
+// public Student(int id, string name, int age, double averageGrade)
+//     {
+//         Id = id;
+//         Name = name;
+//         Age = age;
+//         Avarage = averageGrade;
+//     }
+// public string GetInfo()
+//     {
+//         return $"Id={Id}; Name: {Name}, Age: {Age}, Average Grade: {Avarage}";
+//     }
+// public bool IsExcellentStudent()
+//     {
+//         return Avarage > 4.0;
+//     }
+// }
+
+
+// +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// public class Calculator
+// {
+//     public double FirstNum { get; set; }
+//     public double SecondNum { get; set; }
+
+//     public Calculator(double firstNum, double secondNum)
+//     {
+//         FirstNum = firstNum;
+//         SecondNum = secondNum;
+//     }
+// public double Sum()
+//     {
+//         return FirstNum + SecondNum;
+//     }
+
+//     public double Subtract()
+//     {
+//         return FirstNum - SecondNum;
+//     }
+
+//     public double Multiplication()
+//     {
+//         return FirstNum * SecondNum;
+//     }
+
+//     public double Division()
+//     {
+//         if (SecondNum == 0)
+//         {
+//             Console.WriteLine("На ноль делить нельзя!");
+//             return 0;
+//         }
+//         return FirstNum / SecondNum;
+//     }
+// }
+
+// +++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // // new homework
 
 // // 1)++++++++++++++++++++++++++++++++++++++++++
@@ -54,67 +268,67 @@
 // 3)+++++++++++++++++++++++++++++++++++++++++++
 
 
-public class Author
-{
-    private string name;
-    private int age;
-    private string nationality;
+// public class Author
+// {
+//     private string name;
+//     private int age;
+//     private string nationality;
 
-    public string Name
-    {
-        get { return name; }
-        set { name = value; }
-    }
+//     public string Name
+//     {
+//         get { return name; }
+//         set { name = value; }
+//     }
 
-    public int Age
-    {
-        get { return age; }
-        set { age = value; }
-    }
+//     public int Age
+//     {
+//         get { return age; }
+//         set { age = value; }
+//     }
 
-    public string Nationality
-    {
-        get { return nationality; }
-        set { nationality = value; }
-    }
+//     public string Nationality
+//     {
+//         get { return nationality; }
+//         set { nationality = value; }
+//     }
 
-public Author() {}
+// public Author() {}
     
 
 
 
-    public Author(string name, int age, string nationality)
-    {
-        this.name = name;
-        this.age = age;
-        this.nationality = nationality;
-    }
+//     public Author(string name, int age, string nationality)
+//     {
+//         this.name = name;
+//         this.age = age;
+//         this.nationality = nationality;
+//     }
 
-public string GetName()
-    {
-        return name;
-    }
+// public string GetName()
+//     {
+//         return name;
+//     }
 
-    public int GetAge()
-    {
-        return age;
-    }
+//     public int GetAge()
+//     {
+//         return age;
+//     }
 
-    public string GetNationality()
-    {
-        return nationality;
-    }
+//     public string GetNationality()
+//     {
+//         return nationality;
+//     }
 
-    public void Introduce()
-    {
-        Console.WriteLine($"Меня зовут {name}. Мне {age} лет. Я из {nationality}.");
-    }
+//     public void Introduce()
+//     {
+//         Console.WriteLine($"Меня зовут {name}. Мне {age} лет. Я из {nationality}.");
+//     }
 
-    public void CelebrateBirthday()
-    {
-        age++;
-    }
-}
+//     public void CelebrateBirthday()
+//     {
+//         age++;
+//     }
+// }
 
 
 

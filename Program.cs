@@ -1,4 +1,147 @@
-﻿// new homework
+﻿
+
+
+// Book book1 = new Book("Чистый код", "Роберт Мартин", 2008);
+// Console.WriteLine(book1.GetInfo());
+// Console.WriteLine($"Недавно издана: {book1.IsPublishedRecently()}");
+// Book book2 = new Book("C# в действии", "Джон Скит", 2019);
+// Console.WriteLine(book2.GetInfo());
+// Console.WriteLine($"Недавно издана: {book2.IsPublishedRecently()}");
+// +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// 2)
+
+Console.Write("Введите радиус окружности: ");
+        double inputRadius = Convert.ToDouble(Console.ReadLine());
+
+        Circle circle = new Circle(inputRadius);
+
+        Console.WriteLine($"Площадь: {circle.GetArea()}");
+        Console.WriteLine($"Диаметр: {circle.GetDiameter()}");
+        Console.WriteLine($"Длина окружности: {circle.GetCircumference()}");
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+// var student = new Student(
+//     Convert.ToInt32(Console.ReadLine()),
+//     Console.ReadLine(),
+//     Convert.ToInt32(Console.ReadLine()),
+//     Convert.ToDouble(Console.ReadLine())
+// );
+
+// Console.WriteLine(student.GetInfo());
+// Console.WriteLine("Отличник: " + student.IsExcellentStudent());
+
+// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// while (true)
+// {
+//     Console.Write("Введите операцию (+, -, *, /) или exit для выхода: ");
+//     string op = Console.ReadLine();
+
+//     if (op == "exit")
+//     {
+//         break;
+//     }
+
+//     Console.Write("Введите первое число: ");
+//     double firstNum = Convert.ToDouble(Console.ReadLine());
+
+//     Console.Write("Введите второе число: ");
+//     double secondNum = Convert.ToDouble(Console.ReadLine());
+
+//     Calculator calc = new Calculator(firstNum, secondNum);
+
+//     switch (op)
+//     {
+//         case "+":
+//             Console.WriteLine("Результат: " + calc.Sum());
+//             break;
+//         case "-":
+//             Console.WriteLine("Результат: " + calc.Subtract());
+//             break;
+//         case "*":
+//             Console.WriteLine("Результат: " + calc.Multiplication());
+//             break;
+//         case "/":
+//             if (secondNum != 0)
+//             {
+//                 Console.WriteLine("Результат: " + calc.Division());
+//             }
+//             else
+//             {
+//                 calc.Division();
+//             }
+//             break;
+//         default:
+//             Console.WriteLine("Неизвестная операция!");
+//             break;
+//     }
+// }
+
+// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// new homework
 
 // 1)+++++++++++++++++++++++++++++++++++++
 // Rectangle rect = new Rectangle();
@@ -29,10 +172,10 @@
 
 
 
-Author a3 = new Author("Абдулло", 28, "Таджикистан");
-a3.CelebrateBirthday();
-a3.Introduce();
-Console.WriteLine("Возраст после дня рождения: " + a3.GetAge());
+// Author a3 = new Author("Абдулло", 28, "Таджикистан");
+// a3.CelebrateBirthday();
+// a3.Introduce();
+// Console.WriteLine("Возраст после дня рождения: " + a3.GetAge());
 
 
 
